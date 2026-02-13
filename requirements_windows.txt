@@ -1,0 +1,28 @@
+# Telegram Bot
+aiogram==3.4.1
+aiohttp==3.9.3
+
+# AI
+anthropic==0.18.1
+
+# Web Scraping (без lxml, который вызывает проблемы на Windows)
+beautifulsoup4==4.12.3
+selenium==4.17.2
+fake-useragent==1.4.0
+
+# Database
+sqlalchemy==2.0.25
+aiosqlite==0.19.0
+
+# Utils
+python-dotenv==1.0.1
+
+# Logging
+loguru==0.7.2
+
+# Опциональные (закомментированы, можно установить позже)
+# sentence-transformers==2.3.1
+# scikit-learn==1.4.0
+# redis==5.0.1
+# celery==5.3.6
+# asyncpg==0.29.0
