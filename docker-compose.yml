@@ -1,0 +1,29 @@
+version: '3.8'
+
+services:
+  bot:
+    build: .
+    container_name: stroymaterials_bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./logs:/app/logs
+      - ./stroymaterials.db:/app/stroymaterials.db
+    depends_on:
+      - redis
+    networks:
+      - bot_network
+
+  redis:
+    image: redis:7-alpine
+    container_name: stroymaterials_redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    networks:
+      - bot_network
+
+networks:
+  bot_network:
+    driver: bridge
